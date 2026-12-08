@@ -6,6 +6,12 @@ This project presents a detailed study of **Tensor Processing Units (TPUs)** —
 
 The objective is to provide a clear understanding of TPU architecture, working principles, performance, and comparison with other processing units, along with its applications and future trends.
 
+## Research presentation
+
+[View the accompanying TPU presentation](Tensor%20Processing%20Unit.pptx).
+
+This repository contains an educational overview rather than a benchmark implementation. Hardware specifications, architecture and performance vary across TPU generations; numerical examples below should be read in their original historical context.
+
 ## 📖 Table of Contents
 
 - [What is a TPU?](#what-is-a-tpu)
